@@ -1,1 +1,25 @@
 # Universal Pointer
+
+Table Of Contents
+
+## What is Universal Pointer?
+A tool that allows you to integrate input with game logic related to cursors or pointers.
+
+## What is supported out of the box?
+Integration with Unity's Event System allows Universal Pointer to support a wide arrange of platforms as well as 2D and 3D cameras.
+
+## Supported Game Logic
+* Click/Press
+* Full drag cycle (begin, dragging, end)
+* Selection by clicking/pressing a single game object
+* Selecting multiple game objects inside a bounding box
+* Creating groups of selections
+
+## System Features
+* Unity Events to easily plug your logic to the system.
+* Game logic events.
+* Designed in a modular way to plug-in features that you need or don't need.
+* High quality guaranteed - integration tests
+
+## Integrations
+* Complete Bolt support with step-by-step examples.
