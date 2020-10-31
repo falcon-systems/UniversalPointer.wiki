@@ -21,6 +21,7 @@ Integration with Unity's Event System allows Universal Pointer to support a wide
 * Game logic events.
 * Designed in a modular way to plug-in features that you need or don't need.
 * High quality guaranteed - integration tests
+* Full source code included. Easy to modify, extend and automated tests to verify your changes didn't break anything.
 
 ## Integrations
 * Complete Bolt support with step-by-step examples.
