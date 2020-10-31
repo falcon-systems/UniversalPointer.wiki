@@ -3,7 +3,7 @@
 Table Of Contents
 
 ## What is Universal Pointer?
-A tool that allows you to integrate input with game logic related to cursors or pointers.
+A tool that allows you to easily integrate input with game logic related to cursors or pointers.
 
 ## Which platforms are supported?
 Integration with Unity's Event System allows Universal Pointer to support a wide arrange of platforms as well as 2D and 3D cameras.
@@ -24,6 +24,7 @@ Integration with Unity's Event System allows Universal Pointer to support a wide
 * Examples.
 * Designed in a modular way to plug-in features that you need or don't need.
 * High quality guaranteed - integration tests
+* Support
 * Full source code included. Easy to modify, extend and automated tests to verify your changes didn't break anything.
 
 ## Integrations
