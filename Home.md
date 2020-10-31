@@ -19,6 +19,9 @@ Integration with Unity's Event System allows Universal Pointer to support a wide
 ## System Features
 * Unity Events to easily plug your logic to the system.
 * Game logic events.
+* Easy setup.
+* Easy to customize.
+* Examples.
 * Designed in a modular way to plug-in features that you need or don't need.
 * High quality guaranteed - integration tests
 * Full source code included. Easy to modify, extend and automated tests to verify your changes didn't break anything.
