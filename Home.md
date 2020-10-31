@@ -14,6 +14,7 @@ Integration with Unity's Event System allows Universal Pointer to support a wide
 * Selection by clicking/pressing a single game object
 * Selecting multiple game objects inside a bounding box
 * Creating groups of selections
+* Use of OpenGL to draw a selection square. Supports filled/unfilled.
 
 ## System Features
 * Unity Events to easily plug your logic to the system.
