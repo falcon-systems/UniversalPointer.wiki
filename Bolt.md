@@ -8,7 +8,12 @@ All game logic uses cases supported via code are supported with Bolt. This means
 2. Download and install Bolt.
 3. Download and install Universal Pointer
 4. Go to the folder titled "Integrations" under the "Universal Pointer" folder and unpack the "Bolt integrations package". If things are executed correctly, you should have a folder called "Bolt" under "Integrations" that has a "Scripts", "Scene", and "Macros" folder.
+
+<img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/bolt-installation-step-unpack-integration.jpg" width="1050px" height="250px"/>
+
 5. Rebuild Bolt units by going to 'Tools->Bolt->Build Unit Options'.
+
+<img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer//images/bolt-installation-step-build-unit-options.jpg" width="300px" height="250px"/>
 
 ### Example - Walkthrough
 1. Open the example scene provided under the bolt integrations folder.
