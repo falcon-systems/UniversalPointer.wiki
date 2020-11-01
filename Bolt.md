@@ -10,7 +10,7 @@ All game logic uses cases supported via code are supported with Bolt. This means
 4. Go to the folder titled "Integrations" under the "Universal Pointer" folder and unpack the "Bolt integrations package". If things are executed correctly, you should have a folder called "Bolt" under "Integrations" that has a "Scripts", "Scene", and "Macros" folder.
 5. Rebuild Bolt units by going to 'Tools->Bolt->Build Unit Options'.
 
-### 3D Example - Walkthrough
+### Example - Walkthrough
 1. Open the example scene provided under the bolt integrations folder.
 
 [[/images/bolt-example-3D-walkthrough-step-open-scene.jpg]]
