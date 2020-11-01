@@ -15,7 +15,7 @@ All game logic uses cases supported via code are supported with Bolt. This means
 
 [[/images/bolt-example-3D-walkthrough-step-open-scene.jpg]]
 
-2. Open the "3D Example 1" macro located under the "Macros" folder.
+2. Open the "Example 1" macro located under the "Macros" folder.
 
 [[/images/bolt-example-3D-walkthrough-step-open-example-macro.jpg]]
 
