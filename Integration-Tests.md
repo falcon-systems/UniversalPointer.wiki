@@ -1,9 +1,15 @@
-## What use cases are covered by the tests?
-* Input system receive/process events.
-* Selection system single, multiple select, deselect, group selection.
+- [Installation](#installation)
+- [What use cases are covered by the tests?](#what-use-cases-are-covered-by-the-tests-)
+- [Usage](#usage)
+- [Using it for your own scenes](#using-it-for-your-own-scenes)
+- [Looking ahead](#looking-ahead)
 
 ## Installation
 The test package uses Unity's Testing Framework. Unity's testing framework requires using assemblies. I have included a default configuration for assemblies inside the Universal Pointer Package.
+
+## What use cases are covered by the tests?
+* Input system receive/process events.
+* Selection system single, multiple select, deselect, group selection.
 
 1. Download and import [Unity's testing framework](https://docs.unity3d.com/Packages/com.unity.test-framework@1.1/manual/index.html#installing-unity-test-framework).
 2. Make sure [Unity's new input system](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/QuickStartGuide.html) is installed in your project.
