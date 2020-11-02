@@ -1,3 +1,10 @@
+- [Universal Pointer](#universal-pointer)
+  * [What is Universal Pointer?](#what-is-universal-pointer-)
+  * [Which platforms are supported?](#which-platforms-are-supported-)
+  * [Supported Game Logic](#supported-game-logic)
+  * [System Features](#system-features)
+  * [Integrations](#integrations)
+
 # Universal Pointer
 
 Table Of Contents
