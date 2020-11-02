@@ -1,3 +1,8 @@
+- [What is integrated with Bolt?](#what-is-integrated-with-bolt-)
+- [How to integrate](#how-to-integrate)
+  * [Installation](#installation)
+  * [Example - Walkthrough](#example---walkthrough)
+
 ## What is integrated with Bolt?
 All game logic uses cases supported via code are supported with Bolt. This means sending/receiving input, single/multiple selects/deselects, group selection manipulations.
 
