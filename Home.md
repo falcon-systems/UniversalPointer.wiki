@@ -1,15 +1,12 @@
-- [Universal Pointer](#universal-pointer)
-  * [What is Universal Pointer?](#what-is-universal-pointer-)
-  * [Which platforms are supported?](#which-platforms-are-supported-)
-  * [Supported Game Logic](#supported-game-logic)
-  * [System Features](#system-features)
-  * [Integrations](#integrations)
-
 # Universal Pointer
 
-Table Of Contents
+- [What is it?](#what-is-it-)
+- [Which platforms are supported?](#which-platforms-are-supported-)
+- [Supported Game Logic](#supported-game-logic)
+- [System Features](#system-features)
+- [Integrations](#integrations)
 
-## What is Universal Pointer?
+## What is it?
 A tool that allows you to easily integrate input with game logic related to cursors or pointers.
 
 ## Which platforms are supported?
