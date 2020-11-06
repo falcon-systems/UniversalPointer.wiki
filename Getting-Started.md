@@ -1,4 +1,4 @@
-## Installation
+## Base Installation
 1. In your Unity Editor, go to 'Tools->Universal Pointer->Setup Wizard'
 
 <img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/systems-setup-wizard-window.jpg" width="243px" height="62px"/>
