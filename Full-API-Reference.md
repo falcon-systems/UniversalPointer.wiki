@@ -1,4 +1,4 @@
-## Input - Located in the InputEvents script
+## Input Unity Events - Located in the InputEvents script
 ### PointerBeginDragEventHandler
 Gets called when the system registers the beginning of a drag event.
 
@@ -27,7 +27,7 @@ Gets called when the system registers a click event.
 UnityPointerEvent PointerClickedEventHandler
 ```
 
-## Selection - Located in the SelectionSystem script
+## Selection Unity Events - Located in the SelectionSystem script
 ### SelectedGameObjectEventHandler
 Gets called when the system registers a game object has been selected.
 
