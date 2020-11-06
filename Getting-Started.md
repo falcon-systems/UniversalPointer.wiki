@@ -3,7 +3,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/systems-setup-wizard-window.jpg" width="243px" height="62px"/>
 
-2. Init 2D or Init 3D to install the physics raycaster on the main camera.
+2. Init 2D or Init 3D to install the 2D or 3D physics raycaster on the main camera.
 
 3. Init required systems to install all the components and scripts required by the system.
 
