@@ -16,7 +16,7 @@ After completing the previous steps, your scene should have the following compon
 * Rectangular Bounds
 * Selection Groups
 
-## Creating input events using the package provided default event handlers.
+## Start generating input events
 1. In your Unity Editor, go to 'Tools->Universal Pointer->Selection Wizard'
 
 <img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/getting-started-selection-wizard.jpg" width="284px" height="132px"/>
