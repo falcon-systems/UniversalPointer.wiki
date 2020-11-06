@@ -28,10 +28,10 @@ After completing the previous steps, your scene should have the following compon
 * Manually: the buttons are a shortcut to add the scripts "GameObjectClickEventHandler" and GameObjectDragEventHandler"; add these scripts to the game object to make it generate events.
 
 ## Listening for events
-There are 3 different ways to listen to connect to an input event: using the editor, via code, or using bolt's visual scripting interface.
+There are 3 different ways to listen to connect to an event: using the editor, via code, or using bolt's visual scripting interface.
 
 ### Editor
-1. Select the 'Input Events' game object in the scene.
+1. Select the game object with the script containing the events you want to listen to: 'InputEvents' or 'SelectionSystem'.
 
 <img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/getting-started-input-events.jpg" width="273px" height="473px"/>
 
