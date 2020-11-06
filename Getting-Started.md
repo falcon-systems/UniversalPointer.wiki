@@ -61,5 +61,5 @@ selectionSystem = GameObject.FindObjectOfType<SelectionSystem>();
 ```
 _Snippet taken from the script 'ToggleColorOnMultipleSelection'_
 
-### Bolt
+### Bolt Installation
 Refer to the dedicated bolt section.
