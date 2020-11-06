@@ -1,3 +1,10 @@
+## Installation
+1. In your Unity Editor, go to 'Tools->Universal Pointer->Setup Wizard'
+
+2.
+
+3.
+
 ## Creating input events using the package provided default event handlers.
 1. In your Unity Editor, go to 'Tools->Universal Pointer->Selection Wizard'
 
