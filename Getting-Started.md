@@ -1,14 +1,25 @@
 ## Installation
 1. In your Unity Editor, go to 'Tools->Universal Pointer->Setup Wizard'
 
-2.
+<img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/systems-setup-wizard-window.jpg" width="243px" height="62px"/>
 
-3.
+2. Init 2D or Init 3D to install the physics raycaster on the main camera.
+
+3. Init required systems to install all the components and scripts required by the system.
+
+After completing the previous steps, your scene should have the following components:
+* Physics Raycaster on main camera
+* GL Renderer on main camera
+* Event System with input module
+* Input Events
+* Selection System
+* Rectangular Bounds
+* Selection Groups
 
 ## Creating input events using the package provided default event handlers.
 1. In your Unity Editor, go to 'Tools->Universal Pointer->Selection Wizard'
 
-<img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/getting-started-wizard.jpg" width="284px" height="132px"/>
+<img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/getting-started-selection-wizard.jpg" width="284px" height="132px"/>
 
 
 2. Select any game objects in your scene.
