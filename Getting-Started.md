@@ -1,5 +1,9 @@
 ## Creating input events using the package provided default event handlers.
 1. In your Unity Editor, go to 'Tools->Universal Pointer->Selection Wizard'
+
+<img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/getting-started-wizard.jpg" width="284px" height="132px"/>
+
+
 2. Select any game objects in your scene.
 * To make the game object generate a click/press event, click on 'Make clickable'.
 * To make the game object generate drag events, click on 'Make draggable'.
@@ -44,7 +48,7 @@ Refer to the dedicated bolt section.
 
 ## Full Events API Reference
 
-### Input
+### Input - Located in the InputEvents script
 #### PointerBeginDragEventHandler
 Gets called when the system registers the beginning of a drag event.
 
@@ -73,7 +77,7 @@ Gets called when the system registers a click event.
 UnityPointerEvent PointerClickedEventHandler
 ```
 
-### Selection
+### Selection - Located in the SelectionSystem script
 #### SelectedGameObjectEventHandler
 Gets called when the system registers a game object has been selected.
 
