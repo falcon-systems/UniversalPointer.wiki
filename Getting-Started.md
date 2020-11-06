@@ -43,6 +43,8 @@ Note: To be able to receive the event properties, the method must have 'Universa
 
 <img src="https://raw.githubusercontent.com/wiki/falcon-systems/UniversalPointer/images/getting-started-dynamic.jpg" width="228px" height="293px"/>
 
+The package includes example scenes, scripts and macros (for bolt).
+
 ### Code
 
 Example to listen for events that happen when multiple game objects are being selected.
