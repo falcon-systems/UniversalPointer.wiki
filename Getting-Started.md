@@ -23,8 +23,8 @@ After completing the previous steps, your scene should have the following compon
 
 
 2. Select any game objects in your scene.
-* To make the game object generate a click/press event, click on 'Make clickable'.
-* To make the game object generate drag events, click on 'Make draggable'.
+* To make the game object generate a click/press event, click on 'Add click listener'.
+* To make the game object generate drag events, click on 'Add drag listener'.
 * Manually: the buttons are a shortcut to add the scripts "GameObjectClickEventHandler" and GameObjectDragEventHandler"; add these scripts to the game object to make it generate events.
 
 ## Listening for events
